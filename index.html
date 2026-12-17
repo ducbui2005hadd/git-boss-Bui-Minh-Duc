@@ -1,34 +1,130 @@
-
 <!DOCTYPE html>
 <html lang="vi">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Git Boss - About Me</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#0b0b0d">
+  <meta name="description" content="Trang hồ sơ cá nhân của Duc Bui Minh.">
+  <title>Hồ sơ cá nhân</title>
+  <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-    <header>
-        <h1>Welcome to My Website</h1>
-        <p>Personal Website - Git Collaboration Practice</p>
-    </header>
-    <h1>ERROR - This is a bad commit</h1>
-    <main>
-       <section id="about">
-            <h2>About Me</h2>
-            <p>Xin chào! Tôi là Bùi Minh Đức.</p>
-            <p>Tôi là sinh viên đang học về phát triển phần mềm.</p>
-            <p>Tôi yêu thích lập trình và công nghệ.</p>
-        </section>
+  <nav class="navbar" aria-label="Điều hướng chính">
+    <div class="container nav-inner">
+      <div class="nav-links">
+        <a href="#gioi-thieu">Giới thiệu</a>
+        <a href="#ky-nang">Kỹ năng</a>
+        <a href="#du-an">Dự án</a>
+        <a href="#lien-he">Liên hệ</a>
+      </div>
+    </div>
+  </nav>
 
-        <section id="contact">
-            <h2>Contact</h2>
-            <p>Email: duc@example.com</p>
-            <p>GitHub: ducbui2005hadd</p>
-        </section>
-    </main>
+  <main id="trang-chu" class="container">
+    <div class="intro-grid">
+      <section id="gioi-thieu" class="panel about-panel">
+        <div class="small-icon" aria-hidden="true">✎</div>
+        <h1>Giới thiệu bản thân</h1>
+        <p class="about-copy">Xin chào! Mình là sinh viên ngành Công nghệ thông tin, yêu thích phát triển phần mềm và xây dựng các ứng dụng web. Mình luôn muốn học hỏi công nghệ mới và rèn luyện kỹ năng qua những dự án thực tế.</p>
+        <div class="subheading">SỞ THÍCH</div>
+        <h3>Những điều mình quan tâm</h3>
+        <div class="hobbies">Lập trình &nbsp; | &nbsp; Đọc truyện &nbsp; | &nbsp; Chơi game</div>
+        <div class="watermark">about</div>
+      </section>
 
-    <footer>
-        <p>© 2026 Bui Minh Duc</p>
-    </footer>
+      <aside class="panel profile-panel">
+        <div class="avatar">
+          <img src="avatar.jpg" alt="Ảnh đại diện" onerror="this.remove(); this.parentElement.textContent='D';">
+        </div>
+        <hr class="profile-divider">
+        <div class="profile-info">
+          <div>Tên: <strong>Duc Bui Minh</strong></div>
+          <div>Vai trò: <strong>Sinh viên Công nghệ thông tin</strong></div>
+          <div>Địa điểm: <strong>Hà Nội, Việt Nam</strong></div>
+        </div>
+      </aside>
+    </div>
+
+    <div class="section-grid">
+      <section id="ky-nang" class="panel section-panel">
+        <div class="section-label">Kỹ năng & học tập</div>
+        <h2>Kỹ năng</h2>
+        <div class="skill-list">
+          <span>HTML</span><span>CSS</span><span>JavaScript</span>
+          <span>Java</span><span>React</span><span>SQL</span>
+        </div>
+      </section>
+      <section id="du-an" class="panel section-panel">
+        <div class="section-label">Một số sản phẩm đã thực hiện</div>
+        <h2>Dự án</h2>
+        <div class="project-list">
+          <article class="project">
+            <strong>Virtual Environment Web</strong>
+            <p>Ứng dụng web thực hành môi trường phát triển với Dev Container và GitHub Codespaces.</p>
+          </article>
+          <article class="project">
+            <strong>Smart Greenhouse</strong>
+            <p>Giao diện theo dõi và mô phỏng điều khiển hệ thống tưới nhà kính.</p>
+          </article>
+          <article class="project">
+            <strong>Mini Food Delivery</strong>
+            <p>Ứng dụng giao đồ ăn sử dụng Spring Boot, Vue.js và MySQL.</p>
+          </article>
+        </div>
+      </section>
+    </div>
+
+    <section class="panel schedule-panel" id="lich-hoc">
+      <div class="section-label">Thời khóa biểu</div>
+      <h2>Lịch học tuần này</h2>
+      <div class="schedule-wrap">
+        <table class="schedule">
+          <thead><tr><th>Thứ</th><th>Ca học</th><th>Môn học</th><th>Phòng học</th></tr></thead>
+          <tbody>
+            <tr><td>Thứ 2</td><td>Sáng (7:30 - 10:30)</td><td>Lập trình Web</td><td>A2-301</td></tr>
+            <tr><td>Thứ 4</td><td>Chiều (13:30 - 16:30)</td><td>Cơ sở dữ liệu</td><td>A3-205</td></tr>
+            <tr><td>Thứ 6</td><td>Sáng (7:30 - 10:30)</td><td>Kiểm thử phần mềm</td><td>A2-402</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="panel contact-panel" id="lien-he">
+      <div class="section-label">Kết nối với mình</div>
+      <h2>Liên hệ</h2>
+      <div class="contact-content">
+        <div>
+          <p>Nếu bạn có góp ý hoặc muốn trao đổi về học tập và công nghệ, hãy liên hệ với mình nhé.</p>
+          <div class="contact-links">
+            <div>GitHub: <a href="https://github.com" target="_blank" rel="noopener noreferrer">github.com</a></div>
+            <div>Email: <a href="mailto:your-email@example.com">your-email@example.com</a></div>
+          </div>
+        </div>
+        <form id="contact-form">
+          <input type="text" name="name" placeholder="Họ và tên" aria-label="Họ và tên" required>
+          <input type="email" name="email" placeholder="Email" aria-label="Email" required>
+          <textarea name="message" placeholder="Nội dung liên hệ" aria-label="Nội dung liên hệ" required></textarea>
+          <button type="submit">Gửi liên hệ</button>
+          <p class="form-message" id="form-message" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-inner">
+      <span>© 2026 Duc Bui Minh. Trang hồ sơ cá nhân.</span>
+      <a href="#trang-chu">Quay lại đầu trang</a>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('contact-form').addEventListener('submit', function (event) {
+      event.preventDefault();
+      document.getElementById('form-message').textContent =
+        'Cảm ơn bạn đã gửi lời nhắn! Form này hiện chỉ là bản minh họa.';
+      this.reset();
+    });
+  </script>
 </body>
 </html>
